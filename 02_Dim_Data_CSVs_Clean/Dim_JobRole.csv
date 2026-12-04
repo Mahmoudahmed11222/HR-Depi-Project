@@ -1,0 +1,14 @@
+JobRoleID,JobRole,Job_Level,Salary_Range_Min,Salary_Range_Max
+1,Analytics Manager,Manager,178000,712000
+2,Data Scientist,Mid,22000,88000
+3,Engineering Manager,Manager,146000,585000
+4,HR Business Partner,Mid,155000,620000
+5,HR Executive,Junior,45000,179000
+6,HR Manager,Manager,243000,972000
+7,Machine Learning Engineer,Mid,49000,197000
+8,Manager,Manager,157000,628000
+9,Recruiter,Junior,15000,62000
+10,Sales Executive,Mid,50000,201000
+11,Sales Representative,Junior,18000,72000
+12,Senior Software Engineer,Senior,53000,214000
+13,Software Engineer,Mid,21000,85000

@@ -14,14 +14,14 @@ Human Resources Dataset Analysis — تحليل داتا الموارد البش
 * **Week 1:** Build Data Model, Data Cleaning, and Preprocessing (SQL, Python/pandas).
 * **Week 2:** Determine and Answer Analysis Questions Phase.
 * **Week 3:** Forecasting Questions Phase (Python/scikit-learn).
-* **Week 4:** Visualization Dashboard (Tableau) and Final Presentation.
+* **Week 4:** Visualization Dashboard (Power BI) and Final Presentation.
 
 ## Roles & Responsibilities
 * **Mahmoud Ahmed Hashem:** Project Management, Team Leadership, and Final Review.
 * **Ahmed Mohamed Kamel Ibrahim:** Data Cleaning, Preprocessing, and SQL/Python handling.
 * **Ahmed Aboulghaith Saleh Elhamzawy:** Exploratory Data Analysis & Answering Analysis Questions.
 * **Mohamed Hossiny Ali Mahmoud:** Machine Learning & Forecasting implementation.
-* **Mona Medhat Mahmoud Salem:** Tableau Dashboard design and Final Presentation preparation.
+* **Mona Medhat Mahmoud Salem:** Power BI Dashboard design and Final Presentation preparation.
 
 ## KPIs (Key Performance Indicators)
 * Employee Attrition Rate (معدل مغادرة/استقالة الموظفين).
@@ -31,7 +31,18 @@ Human Resources Dataset Analysis — تحليل داتا الموارد البش
 ## Instructor
 [Abdelrahman ashour]
 
+## Repository Structure
+* `00_Data_CSVs/` — الملفات الأصلية (5 CSV) + HR_Employee_Schema.docx
+* `01_Dim_Data_CSVs/` — جداول الـ Star Schema (Dim_* و Fact_PerformanceReview)
+* `02_Dim_Data_CSVs_Clean/` — نفس الجداول بعد التنظيف
+* `03_Python/` — HR_Final.ipynb
+* `04_SQL/` — سكربتات SQL (إنشاء الجداول، التحميل، العلاقات، Views، أسئلة التحليل) + Diagram Schema
+* `05_Power BI/` — final.pbix + Designs
+* `HR Analytics Project Documentation.pdf`
+
+## Power BI Dashboard
+أربع صفحات: Workforce وAttrition وPerformance وPay.
+
 ## Project Files & Links
 * **GitHub Repository:** [https://github.com/Mahmoudahmed11222/HR-Depi-Project]
 * **Google Drive:** [https://drive.google.com/drive/folders/1BH8bW8ID1p4_Z2QEhbZSvWiSZJBwTeoc]
-* **Tableau Dashboard Link:** []
