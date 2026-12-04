@@ -18,7 +18,7 @@ Human Resources Dataset Analysis: analyzing 1,470 employees and 6,709 performanc
 * **Week 4:** Visualization Dashboard (Power BI) and Final Presentation.
 
 ## Roles & Responsibilities
-* **Mahmoud Ahmed Hashem:* Project Management, Team Leadership, Final Review, Power BI Dashboard development, and contribution to Data Cleaning and SQL.
+* **Mahmoud Ahmed Hashem:** Project Management, Team Leadership, Final Review, Power BI Dashboard development, and contribution to Data Cleaning and SQL.
 * **Ahmed Mohamed Kamel Ibrahim:** Data Cleaning, Preprocessing, and SQL/Python handling.
 * **Ahmed Aboulghaith Saleh Elhamzawy:** Exploratory Data Analysis & Answering Analysis Questions.
 * **Mohamed Hossiny Ali Mahmoud:** Machine Learning & Forecasting implementation.
