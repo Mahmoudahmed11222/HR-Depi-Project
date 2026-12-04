@@ -25,10 +25,16 @@ Human Resources Dataset Analysis: analyzing 1,470 employees and 6,709 performanc
 * **Mona Medhat Mahmoud Salem:** Power BI Dashboard design and Final Presentation preparation.
 
 ## KPIs (Key Performance Indicators)
-* Employee Attrition Rate (معدل مغادرة/استقالة الموظفين).
-* Job Satisfaction & Environment Satisfaction Levels (مستويات الرضا الوظيفي والبيئي).
-* Performance Ratings vs Salary & Experience (مقارنة تقييمات الأداء بالرواتب وسنوات الخبرة).
-
+* Active Employees, Total Hires, and Peak Hire Year
+* Employees by Department, State, Gender, and Age Group
+* Leavers and Attrition Rate, including change vs previous year
+* Attrition Rate by Department, OverTime, and Tenure Band
+* Top 5 Job Roles by Attrition Rate and Leavers by Termination Reason
+* Average Salary by Department and Job Role, and Gender Pay Gap
+* Employees with Out-of-Range Salaries
+* Self Rating, Manager Rating, Rating Gap, and Last Review Score
+* Satisfaction: Leavers vs Stayers, and Satisfaction Trend by Year
+  
 ## Instructor
 [Abdelrahman ashour]
 
