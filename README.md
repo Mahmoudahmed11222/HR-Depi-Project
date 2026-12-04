@@ -1,8 +1,9 @@
 # HR-Depi-Project
 
 ## Project Idea
-Human Resources Dataset Analysis — تحليل داتا الموارد البشرية لـ 1470 موظف و6709 تقييم أداء بهدف دراسة معدل دوران الموظفين (Attrition)، الرضا الوظيفي، والعوامل المؤثرة على أداء الشركة.
+Human Resources Dataset Analysis: analyzing 1,470 employees and 6,709 performance reviews to study employee attrition, job satisfaction, and the factors that affect company performance.
 
+تحليل بيانات الموارد البشرية لـ ١٤٧٠ موظف و٦٧٠٩ تقييم أداء، لدراسة معدل دوران الموظفين والرضا الوظيفي والعوامل المؤثرة على أداء الشركة.
 ## Team Members
 * Mahmoud Ahmed Hashem (Team Leader)
 * Mohamed Hossiny Ali Mahmoud
@@ -17,7 +18,7 @@ Human Resources Dataset Analysis — تحليل داتا الموارد البش
 * **Week 4:** Visualization Dashboard (Power BI) and Final Presentation.
 
 ## Roles & Responsibilities
-* **Mahmoud Ahmed Hashem:** Project Management, Team Leadership, and Final Review.
+* **Mahmoud Ahmed Hashem:* Project Management, Team Leadership, Final Review, Power BI Dashboard development, and contribution to Data Cleaning and SQL.
 * **Ahmed Mohamed Kamel Ibrahim:** Data Cleaning, Preprocessing, and SQL/Python handling.
 * **Ahmed Aboulghaith Saleh Elhamzawy:** Exploratory Data Analysis & Answering Analysis Questions.
 * **Mohamed Hossiny Ali Mahmoud:** Machine Learning & Forecasting implementation.
