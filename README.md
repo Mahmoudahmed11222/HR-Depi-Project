@@ -9,7 +9,7 @@ Human Resources Dataset Analysis: analyzing 1,470 employees and 6,709 performanc
 * Mohamed Hossiny Ali Mahmoud
 * Mona Medhat Mahmoud Salem
 * Ahmed Mohamed Kamel Ibrahim
-* Ahmed Aboulghaith Saleh Elhamzawy
+* Ahmed Abu Elghaith Saleh Elhamzawy
 
 ## Work Plan
 * **Week 1:** Build Data Model, Data Cleaning, and Preprocessing (SQL, Python/pandas).
@@ -20,7 +20,7 @@ Human Resources Dataset Analysis: analyzing 1,470 employees and 6,709 performanc
 ## Roles & Responsibilities
 * **Mahmoud Ahmed Hashem:** Project Management, Team Leadership, Final Review, Power BI Dashboard development, and contribution to Data Cleaning and SQL.
 * **Ahmed Mohamed Kamel Ibrahim:** Data Cleaning, Preprocessing, and SQL/Python handling.
-* **Ahmed Aboulghaith Saleh Elhamzawy:** Exploratory Data Analysis & Answering Analysis Questions.
+* **Ahmed Abu Elghaith Saleh Elhamzawy:** Exploratory Data Analysis & Answering Analysis Questions.
 * **Mohamed Hossiny Ali Mahmoud:** Machine Learning & Forecasting implementation.
 * **Mona Medhat Mahmoud Salem:** Power BI Dashboard design and Final Presentation preparation.
 
@@ -53,3 +53,4 @@ Human Resources Dataset Analysis: analyzing 1,470 employees and 6,709 performanc
 ## Project Files & Links
 * **GitHub Repository:** [https://github.com/Mahmoudahmed11222/HR-Depi-Project]
 * **Google Drive:** [https://drive.google.com/drive/folders/1BH8bW8ID1p4_Z2QEhbZSvWiSZJBwTeoc]
+* **Presentation:** [https://canva.link/syxluga6pwnyiz4]
